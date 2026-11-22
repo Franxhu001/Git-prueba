@@ -1,0 +1,188 @@
+// Archivo 1: simulación de respuesta correcta (status 200) de una API de streaming
+{
+  "status": 200,                                              // Number (código HTTP)
+  "ok": true,                                                 // Boolean
+  "meta": {                                                   // Object (metadatos de paginación)
+    "pagina": 1,                                              // Number
+    "porPagina": 4,                                           // Number
+    "totalResultados": 12,                                    // Number
+    "enlaces": {                                              // Object (enlaces de navegación)
+      "anterior": null,                                       // Null (al estar en la página 1)
+      "siguiente": "https://api.stream.es/v1/series?pagina=2" // String (texto)
+    },
+    "generadoEn": "2026-11-22T19:26:00Z"                      // String (fecha en formato ISO)
+  },
+  "data": [                                                   // Array con 4 series
+    {
+      "id": 1,                                                // Number
+      "titulo": "La Casa de Papel",                           // String (texto)
+      "genero": ["Acción", "Crimen", "Suspense"],             // Array de textos
+      "estreno": 2017,                                        // Number
+      "valoracion": {                                         // Object
+        "media": 8.2,                                         // Number (decimal)
+        "votos": 540000                                       // Number
+      },
+      "reparto": [                                            // Array de objetos
+        {
+          "actor": "Úrsula Corberó",                          // String
+          "personaje": "Tokio",                               // String
+          "principal": true                                   // Boolean
+        },
+        {
+          "actor": "Álvaro Morte",                            // String
+          "personaje": "El Profesor",                         // String
+          "principal": true                                   // Boolean
+        }
+      ],
+      "temporadas": [                                         // Array de objetos
+        {
+          "numero": 1,                                        // Number
+          "episodios": [                                      // Array de objetos
+            {
+              "titulo": "Efectuar lo acordado",               // String
+              "duracionMin": 47                               // Number
+            },
+            {
+              "titulo": "Imprudencias letales",               // String
+              "duracionMin": 41                               // Number
+            }
+          ]
+        }
+      ],
+      "disponibleEn": {                                       // Object con claves dinámicas de país
+        "ES": true,                                           // Boolean
+        "MX": true,                                           // Boolean
+        "US": true                                            // Boolean
+      },
+      "trailer": {                                            // Object
+        "url": "https://stream.es/trailers/lacasadepapel.mp4", // String
+        "duracionSeg": 135                                    // Number
+      }
+    },
+    {
+      "id": 2,                                                // Number
+      "titulo": "Élite",                                      // String
+      "genero": ["Drama", "Misterio"],                        // Array de textos
+      "estreno": 2018,                                        // Number
+      "valoracion": {                                         // Object
+        "media": 7.2,                                         // Number (decimal)
+        "votos": 92000                                        // Number
+      },
+      "reparto": [                                            // Array de objetos
+        {
+          "actor": "Itzan Escamilla",                         // String
+          "personaje": "Samuel García",                       // String
+          "principal": true                                   // Boolean
+        },
+        {
+          "actor": "Ester Expósito",                          // String
+          "personaje": "Carla Rosón",                         // String
+          "principal": false                                  // Boolean
+        }
+      ],
+      "temporadas": [                                         // Array de objetos
+        {
+          "numero": 1,                                        // Number
+          "episodios": [                                      // Array de objetos
+            {
+              "titulo": "Bienvenidos",                        // String
+              "duracionMin": 55                               // Number
+            }
+          ]
+        }
+      ],
+      "disponibleEn": {                                       // Object con claves dinámicas de país
+        "ES": true,                                           // Boolean
+        "MX": false,                                          // Boolean
+        "US": true                                            // Boolean
+      },
+      "trailer": null                                         // Null (sin tráiler disponible)
+    },
+    {
+      "id": 3,                                                // Number
+      "titulo": "Stranger Things",                            // String
+      "genero": ["Ciencia ficción", "Terror", "Drama"],       // Array de textos
+      "estreno": 2016,                                        // Number
+      "valoracion": {                                         // Object
+        "media": 8.7,                                         // Number (decimal)
+        "votos": 1350000                                      // Number
+      },
+      "reparto": [                                            // Array de objetos
+        {
+          "actor": "Millie Bobby Brown",                      // String
+          "personaje": "Once",                                // String
+          "principal": true                                   // Boolean
+        },
+        {
+          "actor": "Finn Wolfhard",                           // String
+          "personaje": "Mike Wheeler",                        // String
+          "principal": true                                   // Boolean
+        }
+      ],
+      "temporadas": [                                         // Array de objetos
+        {
+          "numero": 1,                                        // Number
+          "episodios": [                                      // Array de objetos
+            {
+              "titulo": "La desaparición de Will Byers",      // String
+              "duracionMin": 48                               // Number
+            },
+            {
+              "titulo": "La loca de la calle Maple",          // String
+              "duracionMin": 55                               // Number
+            }
+          ]
+        }
+      ],
+      "disponibleEn": {                                       // Object con claves dinámicas de país
+        "ES": true,                                           // Boolean
+        "MX": true,                                           // Boolean
+        "US": true                                            // Boolean
+      },
+      "trailer": {                                            // Object
+        "url": "https://stream.es/trailers/strangerthings.mp4", // String
+        "duracionSeg": 150                                    // Number
+      }
+    },
+    {
+      "id": 4,                                                // Number
+      "titulo": "Breaking Bad",                               // String
+      "genero": ["Drama", "Crimen", "Suspense"],              // Array de textos
+      "estreno": 2008,                                        // Number
+      "valoracion": {                                         // Object
+        "media": 9.5,                                         // Number (decimal)
+        "votos": 2200000                                      // Number
+      },
+      "reparto": [                                            // Array de objetos
+        {
+          "actor": "Bryan Cranston",                          // String
+          "personaje": "Walter White",                        // String
+          "principal": true                                   // Boolean
+        },
+        {
+          "actor": "Aaron Paul",                              // String
+          "personaje": "Jesse Pinkman",                       // String
+          "principal": true                                   // Boolean
+        }
+      ],
+      "temporadas": [                                         // Array de objetos
+        {
+          "numero": 1,                                        // Number
+          "episodios": [                                      // Array de objetos
+            {
+              "titulo": "Piloto",                             // String
+              "duracionMin": 58                               // Number
+            }
+          ]
+        }
+      ],
+      "disponibleEn": {                                       // Object con claves dinámicas de país
+        "ES": true,                                           // Boolean
+        "MX": true,                                           // Boolean
+        "US": false                                           // Boolean
+      },
+      "trailer": null                                         // Null
+    }
+  ],
+  "errores": []                                               // Array vacío (sin errores)
+}

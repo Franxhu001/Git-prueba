@@ -1,0 +1,161 @@
+// Objeto JSON "clinica" combinando anidación profunda y relaciones por ID:
+{
+  "nombre": "Clínica Salud Valencia",                 // String (texto)
+  "direccion": {                                      // Object (calle, ciudad y codigoPostal)
+    "calle": "Avenida del Puerto, 85",                // String
+    "ciudad": "Valencia",                             // String
+    "codigoPostal": "46023"                           // String
+  },
+  "configuracion": {                                  // Object (horarios y duración)
+    "horarioApertura": "08:00",                       // String (texto)
+    "horarioCierre": "20:00",                         // String (texto)
+    "duracionCitaMinutos": 30                         // Number (número)
+  },
+  "medicos": [                                        // Array de 3 médicos
+    {
+      "id": 1,                                        // Number
+      "nombre": "Dra. Elena Navarro",                 // String (texto)
+      "especialidad": "Medicina General",             // String (texto)
+      "colegiado": "46/12345",                        // String (texto)
+      "consultas": ["Lunes", "Miércoles", "Viernes"]  // Array de textos (días que atiende)
+    },
+    {
+      "id": 2,                                        // Number
+      "nombre": "Dr. Javier Soler",                   // String (texto)
+      "especialidad": "Traumatología",                // String (texto)
+      "colegiado": "46/67890",                        // String (texto)
+      "consultas": ["Martes", "Jueves"]               // Array de textos
+    },
+    {
+      "id": 3,                                        // Number
+      "nombre": "Dra. Marta Vidal",                   // String (texto)
+      "especialidad": "Dermatología",                 // String (texto)
+      "colegiado": "46/54321",                        // String (texto)
+      "consultas": ["Lunes", "Jueves"]                // Array de textos
+    }
+  ],
+  "pacientes": [                                      // Array de 3 pacientes
+    {
+      "id": 101,                                      // Number
+      "nombre": "Carlos Gómez",                       // String (texto)
+      "fechaNacimiento": "1995-04-12",                // String (texto)
+      "seguro": {                                     // Object (compania y numeroPoliza)
+        "compania": "Adeslas",                        // String
+        "numeroPoliza": "POL-987654"                  // String
+      },
+      "alergias": ["Penicilina", "Polen"],            // Array de textos
+      "historial": [                                  // Array de objetos
+        {
+          "fecha": "2026-05-10",                      // String
+          "diagnostico": "Faringitis aguda",          // String
+          "tratamiento": {                            // Object (tratamiento anidado)
+            "medicamento": "Ibuprofeno",              // String
+            "dosis": "600mg cada 8 horas",            // String
+            "duracionDias": 5                         // Number
+          }
+        }
+      ]
+    },
+    {
+      "id": 102,                                      // Number
+      "nombre": "Laura Martínez",                     // String (texto)
+      "fechaNacimiento": "2001-09-23",                // String (texto)
+      "seguro": null,                                 // Null (no tiene seguro)
+      "alergias": [],                                 // Array vacío (sin alergias)
+      "historial": [                                  // Array de objetos
+        {
+          "fecha": "2026-08-14",                      // String
+          "diagnostico": "Esguince de tobillo",       // String
+          "tratamiento": {                            // Object (tratamiento anidado)
+            "medicamento": "Enantyum",                // String
+            "dosis": "25mg cada 8 horas",             // String
+            "duracionDias": 7                         // Number
+          }
+        },
+        {
+          "fecha": "2026-10-02",                      // String
+          "diagnostico": "Dermatitis leve",           // String
+          "tratamiento": {                            // Object
+            "medicamento": "Crema hidratante",        // String
+            "dosis": "2 aplicaciones al día",         // String
+            "duracionDias": 14                        // Number
+          }
+        }
+      ]
+    },
+    {
+      "id": 103,                                      // Number
+      "nombre": "David Ruiz",                         // String (texto)
+      "fechaNacimiento": "1988-11-30",                // String (texto)
+      "seguro": {                                     // Object
+        "compania": "Sanitas",                        // String
+        "numeroPoliza": "SAN-456123"                  // String
+      },
+      "alergias": ["Ácaros"],                         // Array de textos
+      "historial": [                                  // Array de objetos
+        {
+          "fecha": "2026-11-05",                      // String
+          "diagnostico": "Contractura cervical",      // String
+          "tratamiento": {                            // Object
+            "medicamento": "Paracetamol",             // String
+            "dosis": "1g cada 8 horas",               // String
+            "duracionDias": 4                         // Number
+          }
+        }
+      ]
+    }
+  ],
+  "citas": [                                          // Array de 5 citas
+    {
+      "id": 1001,                                     // Number
+      "pacienteId": 101,                              // Number (relacionado con Carlos Gómez)
+      "medicoId": 1,                                  // Number (relacionado con Dra. Elena Navarro)
+      "fecha": "2026-11-23T09:30:00",                 // String (texto)
+      "confirmada": true,                             // Boolean (booleano)
+      "notas": "Revisión general anual."              // String (texto)
+    },
+    {
+      "id": 1002,                                     // Number
+      "pacienteId": 102,                              // Number (relacionado con Laura Martínez)
+      "medicoId": 2,                                  // Number (relacionado con Dr. Javier Soler)
+      "fecha": "2026-11-24T11:00:00",                 // String (texto)
+      "confirmada": true,                             // Boolean (booleano)
+      "notas": "Control de recuperación del tobillo." // String (texto)
+    },
+    {
+      "id": 1003,                                     // Number
+      "pacienteId": 103,                              // Number (relacionado con David Ruiz)
+      "medicoId": 2,                                  // Number (relacionado con Dr. Javier Soler)
+      "fecha": "2026-11-24T11:30:00",                 // String (texto)
+      "confirmada": false,                            // Boolean (booleano)
+      "notas": null                                   // Null (sin notas)
+    },
+    {
+      "id": 1004,                                     // Number
+      "pacienteId": 102,                              // Number (relacionado con Laura Martínez)
+      "medicoId": 3,                                  // Number (relacionado con Dra. Marta Vidal)
+      "fecha": "2026-11-26T16:00:00",                 // String (texto)
+      "confirmada": true,                             // Boolean (booleano)
+      "notas": "Seguimiento de la piel."              // String (texto)
+    },
+    {
+      "id": 1005,                                     // Number
+      "pacienteId": 101,                              // Number (relacionado con Carlos Gómez)
+      "medicoId": 1,                                  // Number (relacionado con Dra. Elena Navarro)
+      "fecha": "2026-11-27T10:00:00",                 // String (texto)
+      "confirmada": false,                            // Boolean (booleano)
+      "notas": null                                   // Null
+    }
+  ]
+}
+
+// --- RESPUESTAS AL RETO EXTRA ---
+// 1. Ruta para acceder al medicamento del primer diagnóstico del segundo paciente:
+//    clinica.pacientes[1].historial[0].tratamiento.medicamento (en este ejemplo devolvería "Enantyum").
+//    (Nota: los índices de los arrays empiezan en 0, por eso el segundo paciente es [1] y el primer diagnóstico es [0]).
+
+// 2. ¿Cómo sabrías qué citas pertenecen a un médico concreto?
+//    Buscando el "id" del médico en el array "medicos" y filtrando en el array "citas" todos los objetos cuyo campo "medicoId" coincida con ese "id".
+
+// 3. ¿Qué pacientes no tienen seguro?
+//    Aquellos cuya propiedad "seguro" tiene el valor null (en este ejemplo, Laura Martínez con id: 102).

@@ -1,0 +1,20 @@
+// Objeto JSON con la propiedad "peliculas" conteniendo un array de 3 objetos:
+{
+  "peliculas": [
+    {
+      "titulo": "Tadeo Jones",         // String (título de la película)
+      "director": "Enrique Gato",      // String (nombre del director)
+      "año": 2012                      // Number (año de estreno)
+    },
+    {
+      "titulo": "Cars",                // String
+      "director": "John Lasseter",     // String
+      "año": 2006                      // Number
+    },
+    {
+      "titulo": "Shrek",               // String
+      "director": "Andrew Adamson",    // String
+      "año": 2001                      // Number
+    }
+  ]
+}

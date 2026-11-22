@@ -1,0 +1,9 @@
+// Objeto JSON con la propiedad "datos" conteniendo un array de diferentes tipos:
+{
+  "datos": [
+    "Teclado mecánico", // 1. String (texto con el nombre del producto)
+    89.99,              // 2. Number (número con su precio)
+    true,               // 3. Boolean (booleano indicando disponibilidad)
+    null                // 4. Null
+  ]
+}

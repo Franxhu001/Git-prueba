@@ -1,0 +1,10 @@
+// Objeto JSON con la propiedad "direccion" como un objeto anidado:
+{
+  "nombre": "Fran",                       // String (nombre de la persona)
+  "edad": 18,                               // Number (edad de la persona)
+  "direccion": {                            // Object (objeto anidado dentro de persona)
+    "calle": "Avenida del Puerto, 120",     // String (nombre y número de la calle)
+    "ciudad": "Valencia",                   // String (nombre de la ciudad)
+    "codigoPostal": "46023"                 // String (código postal; se recomienda texto para conservar ceros iniciales)
+  }
+}

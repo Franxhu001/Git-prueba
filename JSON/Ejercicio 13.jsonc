@@ -1,0 +1,29 @@
+// Objeto JSON con el array "productos" que contiene 4 objetos:
+{
+  "productos": [
+    {
+      "nombre": "SSD NVMe 1TB",           // String (texto)
+      "precio": 64.99,                    // Number (número)
+      "categoria": "Almacenamiento",      // String (texto)
+      "disponible": true                  // Boolean (booleano)
+    },
+    {
+      "nombre": "Auriculares Gaming",     // String (texto)
+      "precio": 79.90,                    // Number (número)
+      "categoria": "Audio",               // String (texto)
+      "disponible": true                  // Boolean (booleano)
+    },
+    {
+      "nombre": "Teclado Mecánico",       // String (texto)
+      "precio": 89.50,                    // Number (número)
+      "categoria": "Periféricos",         // String (texto)
+      "disponible": false                 // Boolean (booleano)
+    },
+    {
+      "nombre": "Monitor 144Hz",          // String (texto)
+      "precio": 189.00,                   // Number (número)
+      "categoria": "Monitores",           // String (texto)
+      "disponible": true                  // Boolean (booleano)
+    }
+  ]
+}

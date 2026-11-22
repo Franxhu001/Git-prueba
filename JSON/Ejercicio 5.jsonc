@@ -1,0 +1,8 @@
+// Objeto JSON que representa un videojuego con todas las propiedades requeridas:
+{
+  "titulo": "Grand Theft Auto IV",                                           // String (texto)
+  "precio": 99.99,                                                          // Number (número)
+  "disponible": true,                                                       // Boolean (booleano)
+  "descripcion": "El juego mas esperado de toda la historia.", // String (texto)
+  "descuento": null                                                         // Null
+}

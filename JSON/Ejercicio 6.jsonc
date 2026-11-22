@@ -1,0 +1,5 @@
+// Objeto JSON con la propiedad "aficiones" conteniendo un array:
+{
+  "nombre": "Carlos",                             // String (nombre de la persona)
+  "aficiones": ["fútbol", "música", "videojuegos"] // Array de strings con las tres aficiones
+}

@@ -1,0 +1,50 @@
+// Objeto JSON con el array "pedidos" que contiene 3 objetos anidados en varios niveles:
+{
+  "pedidos": [
+    {
+      "numero": 1001,                             // Number (número de pedido)
+      "cliente": {                                // Object (objeto cliente)
+        "nombre": "Carlos Gómez",                 // String (texto)
+        "email": "carlos.gomez@email.com",        // String (texto)
+        "direccion": {                            // Object (otro objeto anidado)
+          "calle": "Avenida del Puerto, 45",      // String (texto)
+          "ciudad": "Valencia",                   // String (texto)
+          "codigoPostal": "46023"                 // String (texto)
+        }
+      },
+      "producto": "Teclado Mecánico",             // String (texto)
+      "cantidad": 1,                              // Number (número)
+      "entregado": true                           // Boolean (booleano)
+    },
+    {
+      "numero": 1002,                             // Number (número de pedido)
+      "cliente": {                                // Object (objeto cliente)
+        "nombre": "Laura Martínez",               // String (texto)
+        "email": "laura.m@email.com",             // String (texto)
+        "direccion": {                            // Object (otro objeto anidado)
+          "calle": "Calle Gran Vía, 12",          // String (texto)
+          "ciudad": "Madrid",                     // String (texto)
+          "codigoPostal": "28013"                 // String (texto)
+        }
+      },
+      "producto": "Monitor 27 pulgadas",          // String (texto)
+      "cantidad": 2,                              // Number (número)
+      "entregado": false                          // Boolean (booleano)
+    },
+    {
+      "numero": 1003,                             // Number (número de pedido)
+      "cliente": {                                // Object (objeto cliente)
+        "nombre": "David Ruiz",                   // String (texto)
+        "email": "david.ruiz@email.com",          // String (texto)
+        "direccion": {                            // Object (otro objeto anidado)
+          "calle": "Calle Colón, 88",             // String (texto)
+          "ciudad": "Valencia",                   // String (texto)
+          "codigoPostal": "46004"                 // String (texto)
+        }
+      },
+      "producto": "Ratón Inalámbrico",            // String (texto)
+      "cantidad": 3,                              // Number (número)
+      "entregado": true                           // Boolean (booleano)
+    }
+  ]
+}

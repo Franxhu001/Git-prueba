@@ -1,0 +1,107 @@
+// Objeto JSON "tienda" con 3 categorías y mínimo 2 productos por categoría:
+{
+  "nombre": "PCComponentes Valencia",                   // String (texto)
+  "abierta": true,                                      // Boolean (booleano)
+  "contacto": {                                         // Object (objeto contacto)
+    "telefono": "+34 960 123 456",                      // String (texto)
+    "email": "contacto@pcvalencia.es"                   // String (texto)
+  },
+  "categorias": [                                       // Array con 3 categorías
+    {
+      "id": 1,                                          // Number (número)
+      "nombre": "Hardware y Componentes",               // String (texto)
+      "productos": [                                    // Array con 2 productos
+        {
+          "sku": "HW-SSD-001",                          // String (texto)
+          "nombre": "SSD NVMe 1TB PCIe 4.0",            // String (texto)
+          "precio": 64.99,                              // Number (número decimal)
+          "stock": 25,                                  // Number (número)
+          "etiquetas": ["almacenamiento", "nvme", "pc"], // Array de textos (mínimo 2)
+          "dimensiones": {                              // Object (alto, ancho y fondo)
+            "alto": 0.2,                                // Number
+            "ancho": 2.2,                               // Number
+            "fondo": 8.0                                // Number
+          },
+          "disponible": true                            // Boolean (booleano)
+        },
+        {
+          "sku": "HW-GPU-002",                          // String (texto)
+          "nombre": "Tarjeta Gráfica RTX 4060 8GB",     // String (texto)
+          "precio": 319.50,                             // Number (número decimal)
+          "stock": 8,                                   // Number (número)
+          "etiquetas": ["gaming", "nvidia", "grafica"], // Array de textos (mínimo 2)
+          "dimensiones": {                              // Object (alto, ancho y fondo)
+            "alto": 4.1,                                // Number
+            "ancho": 12.0,                              // Number
+            "fondo": 24.5                               // Number
+          },
+          "disponible": true                            // Boolean (booleano)
+        }
+      ]
+    },
+    {
+      "id": 2,                                          // Number (número)
+      "nombre": "Periféricos",                          // String (texto)
+      "productos": [                                    // Array con 2 productos
+        {
+          "sku": "PR-TEC-001",                          // String (texto)
+          "nombre": "Teclado Mecánico RGB",             // String (texto)
+          "precio": 79.95,                              // Number (número decimal)
+          "stock": 14,                                  // Number (número)
+          "etiquetas": ["teclado", "mecanico", "rgb"],  // Array de textos (mínimo 2)
+          "dimensiones": {                              // Object (alto, ancho y fondo)
+            "alto": 3.5,                                // Number
+            "ancho": 13.5,                              // Number
+            "fondo": 36.0                               // Number
+          },
+          "disponible": true                            // Boolean (booleano)
+        },
+        {
+          "sku": "PR-AUR-002",                          // String (texto)
+          "nombre": "Auriculares Inalámbricos Pro",     // String (texto)
+          "precio": 119.99,                             // Number (número decimal)
+          "stock": 0,                                   // Number (número)
+          "etiquetas": ["audio", "wireless", "gaming"], // Array de textos (mínimo 2)
+          "dimensiones": {                              // Object (alto, ancho y fondo)
+            "alto": 19.5,                               // Number
+            "ancho": 17.0,                              // Number
+            "fondo": 8.5                                // Number
+          },
+          "disponible": false                           // Boolean (booleano)
+        }
+      ]
+    },
+    {
+      "id": 3,                                          // Number (número)
+      "nombre": "Monitores",                            // String (texto)
+      "productos": [                                    // Array con 2 productos
+        {
+          "sku": "MN-24G-001",                          // String (texto)
+          "nombre": "Monitor Gaming 24 pulgadas 165Hz", // String (texto)
+          "precio": 149.90,                             // Number (número decimal)
+          "stock": 10,                                  // Number (número)
+          "etiquetas": ["monitor", "165hz", "fullhd"],  // Array de textos (mínimo 2)
+          "dimensiones": {                              // Object (alto, ancho y fondo)
+            "alto": 41.2,                               // Number
+            "ancho": 54.0,                              // Number
+            "fondo": 18.5                               // Number
+          },
+          "disponible": true                            // Boolean (booleano)
+        },
+        {
+          "sku": "MN-27Q-002",                          // String (texto)
+          "nombre": "Monitor 27 pulgadas QHD IPS",      // String (texto)
+          "precio": 249.00,                             // Number (número decimal)
+          "stock": 4,                                   // Number (número)
+          "etiquetas": ["monitor", "2k", "ips"],        // Array de textos (mínimo 2)
+          "dimensiones": {                              // Object (alto, ancho y fondo)
+            "alto": 45.8,                               // Number
+            "ancho": 61.3,                              // Number
+            "fondo": 21.0                               // Number
+          },
+          "disponible": true                            // Boolean (booleano)
+        }
+      ]
+    }
+  ]
+}

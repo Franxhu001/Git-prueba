@@ -1,0 +1,122 @@
+// Objeto JSON "redSocial" con tres arrays al mismo nivel relacionados por ID:
+{
+  "usuarios": [                                     // Array con 3 usuarios
+    {
+      "id": 1,                                      // Number (ID único del usuario)
+      "usuario": "@franchu_valencia",               // String (texto)
+      "perfil": {                                   // Object (perfil del usuario)
+        "bio": "Administración de sistemas y gimnasio.", // String (texto)
+        "ubicacion": "Valencia",                    // String (texto)
+        "verificado": true                          // Boolean (booleano)
+      },
+      "siguiendo": [2, 3]                           // Array de IDs (no incluye su propio ID 1)
+    },
+    {
+      "id": 2,                                      // Number
+      "usuario": "@leo_asir",                       // String
+      "perfil": {                                   // Object
+        "bio": "Redes, servidores y café.",         // String
+        "ubicacion": "Valencia",                    // String
+        "verificado": false                         // Boolean
+      },
+      "siguiendo": [1]                              // Array de IDs (no incluye su propio ID 2)
+    },
+    {
+      "id": 3,                                      // Number
+      "usuario": "@nuria_tech",                     // String
+      "perfil": {                                   // Object
+        "bio": "Bases de datos y desarrollo web.",  // String
+        "ubicacion": "Madrid",                      // String
+        "verificado": true                          // Boolean
+      },
+      "siguiendo": [1, 2]                           // Array de IDs (no incluye su propio ID 3)
+    }
+  ],
+  "publicaciones": [                                // Array con 4 publicaciones
+    {
+      "id": 101,                                    // Number (ID único de publicación)
+      "autorId": 1,                                 // Number (existe en usuarios: @franchu_valencia)
+      "texto": "Terminando las prácticas de JSON y bases de datos.", // String
+      "fecha": "2026-11-22T18:30:00",               // String (formato ISO)
+      "reacciones": {                               // Object (contadores numéricos)
+        "meGusta": 15,                              // Number
+        "risa": 2,                                  // Number
+        "sorpresa": 1                               // Number
+      },
+      "hashtags": ["#ASIR", "#JSON", "#Sistemas"]   // Array de textos
+    },
+    {
+      "id": 102,                                    // Number
+      "autorId": 2,                                 // Number (existe en usuarios: @leo_asir)
+      "texto": "Hoy toca montar un servidor en Ubuntu desde cero.", // String
+      "fecha": "2026-11-22T19:00:00",               // String
+      "reacciones": {                               // Object
+        "meGusta": 24,                              // Number
+        "risa": 0,                                  // Number
+        "sorpresa": 4                               // Number
+      },
+      "hashtags": ["#Linux", "#UbuntuServer"]       // Array de textos
+    },
+    {
+      "id": 103,                                    // Number
+      "autorId": 3,                                 // Number (existe en usuarios: @nuria_tech)
+      "texto": "Por fin fin de semana después de tantos exámenes.", // String
+      "fecha": "2026-11-22T19:15:00",               // String
+      "reacciones": {                               // Object
+        "meGusta": 42,                              // Number
+        "risa": 8,                                  // Number
+        "sorpresa": 0                               // Number
+      },
+      "hashtags": []                                // Array vacío (cumple el reto extra)
+    },
+    {
+      "id": 104,                                    // Number
+      "autorId": 1,                                 // Number (existe en usuarios: @franchu_valencia)
+      "texto": "Buen entrenamiento de pecho hoy en el gym.", // String
+      "fecha": "2026-11-22T19:20:00",               // String
+      "reacciones": {                               // Object
+        "meGusta": 19,                              // Number
+        "risa": 1,                                  // Number
+        "sorpresa": 3                               // Number
+      },
+      "hashtags": ["#Fitness", "#Valencia"]         // Array de textos
+    }
+  ],
+  "comentarios": [                                  // Array con 5 comentarios
+    {
+      "id": 501,                                    // Number (ID único de comentario)
+      "publicacionId": 101,                         // Number (existe en publicaciones)
+      "autorId": 2,                                 // Number (existe en usuarios: @leo_asir)
+      "texto": "¡Ánimo que ya queda poco para acabar!", // String
+      "editado": false                              // Boolean
+    },
+    {
+      "id": 502,                                    // Number
+      "publicacionId": 101,                         // Number (existe en publicaciones)
+      "autorId": 3,                                 // Number (existe en usuarios: @nuria_tech)
+      "texto": "Si tienes dudas con los IDs avísame.", // String
+      "editado": true                               // Boolean
+    },
+    {
+      "id": 503,                                    // Number
+      "publicacionId": 102,                         // Number (existe en publicaciones)
+      "autorId": 1,                                 // Number (existe en usuarios: @franchu_valencia)
+      "texto": "Acuérdate de configurar bien los permisos de Samba.", // String
+      "editado": false                              // Boolean
+    },
+    {
+      "id": 504,                                    // Number
+      "publicacionId": 103,                         // Number (existe en publicaciones)
+      "autorId": 2,                                 // Number (existe en usuarios: @leo_asir)
+      "texto": "Totalmente merecido.",              // String
+      "editado": false                              // Boolean
+    },
+    {
+      "id": 505,                                    // Number
+      "publicacionId": 104,                         // Number (existe en publicaciones)
+      "autorId": 3,                                 // Number (existe en usuarios: @nuria_tech)
+      "texto": "¡A seguir dándole duro!",           // String
+      "editado": true                               // Boolean
+    }
+  ]
+}

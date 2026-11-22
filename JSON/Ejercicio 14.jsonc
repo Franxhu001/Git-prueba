@@ -1,0 +1,23 @@
+// Objeto JSON con el array "videojuegos" conteniendo 3 objetos:
+{
+  "videojuegos": [
+    {
+      "titulo": "Fortnite",             // String (texto)
+      "genero": "Battle Royale",        // String (texto)
+      "precio": 0,                      // Number (uno de los juegos con precio 0)
+      "multijugador": true              // Boolean (booleano)
+    },
+    {
+      "titulo": "Minecraft",            // String (texto)
+      "genero": "Sandbox",              // String (texto)
+      "precio": 29.99,                  // Number (número)
+      "multijugador": true              // Boolean (booleano)
+    },
+    {
+      "titulo": "Resident Evil 2",      // String (texto)
+      "genero": "Survival Horror",      // String (texto)
+      "precio": 39.99,                  // Number (número)
+      "multijugador": false             // Boolean (Juego multijugador en false)
+    }
+  ]
+}

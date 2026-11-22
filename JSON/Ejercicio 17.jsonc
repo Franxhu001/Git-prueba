@@ -1,0 +1,147 @@
+// Objeto JSON "academia" con 4 niveles de profundidad, 3 cursos y al menos 3 alumnos por curso:
+{
+  "nombre": "Digitech Formación",                     // String (texto)
+  "fundacion": 2018,                                  // Number (año)
+  "sede": {                                           // Object (sede)
+    "ciudad": "Valencia",                             // String (texto)
+    "pais": "España",                                 // String (texto)
+    "coordenadas": {                                  // Object (coordenadas anidadas)
+      "lat": 39.4699,                                 // Number (latitud)
+      "lng": -0.3763                                  // Number (longitud)
+    }
+  },
+  "cursos": [                                         // Array con 3 cursos
+    {
+      "codigo": "ASIR-101",                           // String (texto)
+      "titulo": "Administración de Sistemas Operativos", // String (texto)
+      "profesor": {                                   // Object (profesor)
+        "nombre": "Noèlia Martínez",                  // String (texto)
+        "especialidades": ["Linux", "Windows Server", "Virtualización"], // Array de textos
+        "contacto": {                                 // Object (contacto anidado)
+          "email": "noelia.m@digitech.es",            // String (texto)
+          "telefono": "+34 960 111 222"               // String (texto)
+        }
+      },
+      "horario": [                                    // Array de objetos (horario)
+        {
+          "dia": "Lunes",                             // String (texto)
+          "inicio": "08:30",                          // String (texto)
+          "fin": "10:30"                              // String (texto)
+        },
+        {
+          "dia": "Miércoles",                         // String (texto)
+          "inicio": "10:45",                          // String (texto)
+          "fin": "12:45"                              // String (texto)
+        }
+      ],
+      "alumnos": [                                    // Array con al menos 3 alumnos
+        {
+          "nombre": "Leo Soler",                      // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [8.5, 9.0, 8.75],                  // Array de números
+          "notaFinal": 8.75                           // Number
+        },
+        {
+          "nombre": "Nuria Tronchoni",                // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [9.2, 8.8, 9.5],                   // Array de números
+          "notaFinal": 9.16                           // Number
+        },
+        {
+          "nombre": "Fran Furio",                     // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [8.0, 8.5],                        // Array de números
+          "notaFinal": null                           // Null (todavía no tiene nota final)
+        }
+      ]
+    },
+    {
+      "codigo": "ASIR-102",                           // String (texto)
+      "titulo": "Planificación y Administración de Redes", // String (texto)
+      "profesor": {                                   // Object (profesor)
+        "nombre": "Carlos Navarro",                   // String (texto)
+        "especialidades": ["Cisco", "Subnetting", "Seguridad de Red"], // Array de textos
+        "contacto": {                                 // Object (contacto anidado)
+          "email": "carlos.n@digitech.es",            // String (texto)
+          "telefono": "+34 960 333 444"               // String (texto)
+        }
+      },
+      "horario": [                                    // Array de objetos (horario)
+        {
+          "dia": "Martes",                            // String (texto)
+          "inicio": "08:30",                          // String (texto)
+          "fin": "11:30"                              // String (texto)
+        },
+        {
+          "dia": "Jueves",                            // String (texto)
+          "inicio": "11:45",                          // String (texto)
+          "fin": "13:45"                              // String (texto)
+        }
+      ],
+      "alumnos": [                                    // Array con al menos 3 alumnos
+        {
+          "nombre": "Leo Soler",                // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [7.5, 8.0, 7.8],                   // Array de números
+          "notaFinal": 7.76                           // Number
+        },
+        {
+          "nombre": "Fran Furio",                    // String (texto)
+          "activo": false,                            // Boolean (booleano)
+          "notas": [6.0, 5.5],                        // Array de números
+          "notaFinal": null                           // Null
+        },
+        {
+          "nombre": "David López",                     // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [9.0, 9.5, 9.2],                   // Array de números
+          "notaFinal": 9.23                           // Number
+        }
+      ]
+    },
+    {
+      "codigo": "ASIR-103",                           // String (texto)
+      "titulo": "Gestión de Bases de Datos",          // String (texto)
+      "profesor": {                                   // Object (profesor)
+        "nombre": "Elena Vidal",                      // String (texto)
+        "especialidades": ["SQL", "XML", "JSON"],     // Array de textos
+        "contacto": {                                 // Object (contacto anidado)
+          "email": "elena.v@digitech.es",             // String (texto)
+          "telefono": "+34 960 555 666"               // String (texto)
+        }
+      },
+      "horario": [                                    // Array de objetos (horario)
+        {
+          "dia": "Miércoles",                         // String (texto)
+          "inicio": "08:30",                          // String (texto)
+          "fin": "10:30"                              // String (texto)
+        },
+        {
+          "dia": "Viernes",                           // String (texto)
+          "inicio": "09:30",                          // String (texto)
+          "fin": "12:30"                              // String (texto)
+        }
+      ],
+      "alumnos": [                                    // Array con al menos 3 alumnos
+        {
+          "nombre": "Laura Gómez",                    // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [8.0, 8.2, 8.8],                   // Array de números
+          "notaFinal": 8.33                           // Number
+        },
+        {
+          "nombre": "Rufus Sánchez",                  // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [7.0, 7.5],                        // Array de números
+          "notaFinal": null                           // Null
+        },
+        {
+          "nombre": "Sofía Ruiz",                     // String (texto)
+          "activo": true,                             // Boolean (booleano)
+          "notas": [9.5, 9.8, 9.6],                   // Array de números
+          "notaFinal": 9.63                           // Number
+        }
+      ]
+    }
+  ]
+}

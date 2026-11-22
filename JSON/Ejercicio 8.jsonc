@@ -1,0 +1,17 @@
+// Objeto JSON con la propiedad "alumnos" conteniendo un array de 3 objetos:
+{
+  "alumnos": [
+    {
+      "nombre": "Leo",      // String (nombre del primer alumno)
+      "edad": 18            // Number (edad del primer alumno)
+    },
+    {
+      "nombre": "Nuria",    // String (nombre del segundo alumno)
+      "edad": 19            // Number (edad del segundo alumno)
+    },
+    {
+      "nombre": "David",    // String (nombre del tercer alumno)
+      "edad": 18            // Number (edad del tercer alumno)
+    }
+  ]
+}

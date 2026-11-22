@@ -1,0 +1,32 @@
+// Archivo 2: simulación de respuesta con error (status 404)
+{
+  "status": 404,                                              // Number (código de error)
+  "ok": false,                                                // Boolean
+  "data": null,                                               // Null (no hay datos al fallar)
+  "errores": [                                                // Array con 2 objetos de error
+    {
+      "codigo": "ERR_RECURSO_NO_ENCONTRADO",                  // String
+      "mensaje": "La categoría o página solicitada no existe.", // String
+      "campo": "pagina"                                       // String
+    },
+    {
+      "codigo": "ERR_PARAMETRO_INVALIDO",                     // String
+      "mensaje": "El código de país indicado no es válido.",  // String
+      "campo": "pais"                                         // String
+    }
+  ]
+}
+
+// --- RESPUESTAS AL RETO EXTRA (asumiendo que el objeto raíz se llama "respuesta") ---
+
+// 1. Título del segundo episodio de la primera temporada de la tercera serie:
+//    respuesta.data[2].temporadas[0].episodios[1].titulo
+//    (Devuelve: "La loca de la calle Maple")
+
+// 2. Nombre del actor principal de la primera serie:
+//    respuesta.data[0].reparto[0].actor
+//    (Devuelve: "Úrsula Corberó")
+
+// 3. Si la segunda serie está disponible en "MX":
+//    respuesta.data[1].disponibleEn.MX   (o también: respuesta.data[1].disponibleEn["MX"])
+//    (Devuelve: false)

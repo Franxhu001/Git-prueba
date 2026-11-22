@@ -1,0 +1,25 @@
+// Objeto JSON con el array "alumnos" que contiene 4 objetos:
+{
+  "alumnos": [
+    {
+      "nombre": "Leo",      // String (texto)
+      "edad": 18,           // Number (número)
+      "aprobado": true      // Boolean (booleano)
+    },
+    {
+      "nombre": "Nuria",    // String (texto)
+      "edad": 19,           // Number (número)
+      "aprobado": true      // Boolean (booleano)
+    },
+    {
+      "nombre": "David",    // String (texto)
+      "edad": 18,           // Number (número)
+      "aprobado": false     // Boolean (booleano)
+    },
+    {
+      "nombre": "Fran",     // String (texto)
+      "edad": 18,           // Number (número)
+      "aprobado": true      // Boolean (booleano)
+    }
+  ]
+}

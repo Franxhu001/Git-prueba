@@ -1,0 +1,6 @@
+{
+  "nombre": "Carlos",    // String
+  "edad": 30,              // Number
+  "esEstudiante": false,   // Boolean
+  "telefono": null         // Null
+}

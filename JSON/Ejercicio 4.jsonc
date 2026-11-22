@@ -1,0 +1,12 @@
+// Errores encontrados en el JSON original:
+// 1. Falta una coma (,) después de "Laura".
+// 2. "verdadero" no es válido; los booleanos en JSON deben ir en inglés (true).
+// 3. Sobra la coma (,) final después de "Valencia".
+
+// JSON corregido y válido:
+{
+  "nombre": "Laura",
+  "edad": 22,
+  "activo": true,
+  "ciudad": "Valencia"
+}

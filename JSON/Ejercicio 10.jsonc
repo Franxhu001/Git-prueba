@@ -1,0 +1,25 @@
+// Objeto JSON "tienda" combinando objetos anidados y un array de objetos:
+{
+  "nombre": "FranchuStore Valencia",            // String (nombre de la tienda)
+  "direccion": {                                // Object (objeto anidado con calle y ciudad)
+    "calle": "Calle Colón, 45",                 // String
+    "ciudad": "Valencia"                        // String
+  },
+  "productos": [                                // Array de 3 objetos (productos)
+    {
+      "nombre": "Ratón inalámbrico",            // String
+      "precio": 24.99,                          // Number
+      "disponible": true                        // Boolean
+    },
+    {
+      "nombre": "Monitor 27 pulgadas",          // String
+      "precio": 199.50,                         // Number
+      "disponible": true                        // Boolean
+    },
+    {
+      "nombre": "Tarjeta gráfica RTX 4060",     // String
+      "precio": 329.00,                         // Number
+      "disponible": false                       // Boolean
+    }
+  ]
+}
