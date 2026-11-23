@@ -1,0 +1,169 @@
+{
+  "biblioteca": {
+    "nombre": "Biblioteca Municipal Joanot Martorell",
+    "fundacion": 1994,
+    "direccion": {
+      "calle": "Calle Mayor 27",
+      "ciudad": "Gandia",
+      "codigoPostal": "46700",
+      "coordenadas": {
+        "lat": 38.968,
+        "lng": -0.181
+      }
+    },
+    "configuracion": {
+      "horarioApertura": "08:30",
+      "horarioCierre": "20:30",
+      "diasPrestamo": 21,
+      "abiertaFestivos": true
+    },
+    "bibliotecarios": [
+      {
+        "id": 1,
+        "nombre": "Carmen Soler",
+        "seccion": "Sala juvenil",
+        "numeroEmpleado": "B-2001",
+        "turnos": ["lunes", "miercoles"],
+        "contacto": {
+          "email": "carmensoler@bilbiogandia.es",
+          "telefono": "+34 600 111 222"
+        }
+      },
+      {
+        "id": 2,
+        "nombre": "Andrés Pastor",
+        "seccion": "Fonoteca",
+        "numeroEmpleado": "B-2002",
+        "turnos": ["martes", "jueves", "viernes"],
+        "contacto": {
+          "email": "andres.pastor@bibliogandia.es",
+          "telefono": "+34 600 333 444"
+        }
+      },
+      {
+        "id": 3,
+        "nombre": "Marta Gil",
+        "seccion": "Fondo antiguo",
+        "numeroEmpleado": "B-2003",
+        "turnos": ["miercoles", "viernes"],
+        "contacto": {
+          "email": "marta.gil@bibliogandia.es",
+          "telefono": "+34 600 555 666"
+        }
+      }
+    ],
+    "socios": [
+      {
+        "id": 1,
+        "nombre": "Irene Calabuig",
+        "fechaNacimiento": "1979-02-11",
+        "carnet": {
+          "tipo": "Adulto",
+          "numero": "SOC-4408"
+        },
+        "intereses": ["misterio", "poesia"],
+        "historial": [
+          {
+            "fecha": "2026-09-12",
+            "genero": "Misterio",
+            "libro": {
+              "titulo": "La casa del faro",
+              "autor": "Elvira Soriano",
+              "paginas": 288
+            }
+          },
+          {
+            "fecha": "2026-05-03",
+            "genero": "Poesia",
+            "libro": {
+              "titulo": "Versos de agua",
+              "autor": "Clara Esteve",
+              "paginas": 224
+            }
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "nombre": "Jaume Tormo",
+        "fechaNacimiento": "1951-08-27",
+        "carnet": null,
+        "intereses": ["teatro"],
+        "historial": [
+          {
+            "fecha": "2026-04-19",
+            "genero": "Teatro",
+            "libro": {
+              "titulo": "Telón de fondo",
+              "autor": "Rafael Panadés",
+              "paginas": 176
+            }
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "nombre": "Carla Ibañez",
+        "fechaNacimiento": "2009-05-14",
+        "carnet": {
+          "tipo": "Juvenil",
+          "numero": "SOC-9023"
+        },
+        "intereses": [],
+        "historial": [
+          {
+            "fecha": "2026-08-25",
+            "genero": "Fantasía",
+            "libro": {
+              "titulo": "El bosque de cristal",
+              "autor": "Noa Ferrando",
+              "paginas": 224
+            }
+          }
+        ]
+      }
+    ],
+    "prestamos": [
+      {
+        "id": 1,
+        "socioId": 2,
+        "bibliotecarioId": 3,
+        "fecha": "2026-10-12T10:15:00",
+        "devuelto": true,
+        "notas": "Ampliacion de plazo"
+      },
+      {
+        "id": 2,
+        "socioId": 1,
+        "bibliotecarioId": 1,
+        "fecha": "2026-10-13T16:30:00",
+        "devuelto": true,
+        "notas": null
+      },
+      {
+        "id": 3,
+        "socioId": 3,
+        "bibliotecarioId": 2,
+        "fecha": "2026-10-16T12:00:00",
+        "devuelto": false,
+        "notas": "Pendiente de devolver"
+      },
+      {
+        "id": 4,
+        "socioId": 1,
+        "bibliotecarioId": 3,
+        "fecha": "2026-10-15T09:45:00",
+        "devuelto": false,
+        "notas": "Reserva de novedad"
+      },
+      {
+        "id": 5,
+        "socioId": 2,
+        "bibliotecarioId": 2,
+        "fecha": "2026-10-20T18:00:00",
+        "devuelto": true,
+        "notas": null
+      }
+    ]
+  }
+}
