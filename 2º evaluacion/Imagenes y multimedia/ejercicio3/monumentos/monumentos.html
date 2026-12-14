@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monumentos de Valencia</title>
+</head>
+<body>
+    <h1>Monumentos de Valencia</h1>
+
+    <h2>La Lonja de la Seda</h2>
+    <p>Edificio gótico del siglo XV donde se comerciaba con la seda. Fue declarado Patrimonio de la Humanidad por la UNESCO en 1996 y destaca su Sala de Contratación, con columnas en forma de espiral.</p>
+    <figure>
+        <img src="img/lonja.jpg" alt="Interior de la Lonja con columnas retorcidas en espiral que se abren como palmeras hasta el techo abovedado" width="400">
+        <figcaption>Sala de Contratación de la Lonja de la Seda.</figcaption>
+    </figure>
+
+    <h2>El Miguelete</h2>
+    <p>Es el campanario de la Catedral de Valencia. Tiene planta octogonal, mide unos 50 metros y, tras subir sus 207 escalones, ofrece una de las mejores vistas de la ciudad.</p>
+    <figure>
+        <img src="img/miguelete.jpg" alt="Torre octogonal de piedra junto a la fachada de la catedral, vista desde la plaza de la Reina" width="400">
+        <figcaption>El Miguelete visto desde la plaza de la Reina.</figcaption>
+    </figure>
+
+    <h2>Torres de Serranos</h2>
+    <p>Puerta de la antigua muralla medieval, construida a finales del siglo XIV. Era la entrada principal a la ciudad y hoy es el lugar desde el que se hace la "Crida" que abre las Fallas.</p>
+    <figure>
+        <img src="img/serranos.jpg" alt="Gran puerta medieval de piedra con dos torres almenadas a los lados y un arco central" width="400">
+        <figcaption>Torres de Serranos, antigua puerta de la muralla.</figcaption>
+    </figure>
+
+    <!--
+    RETO: ¿Por qué es mejor <figure> + <figcaption> que <img> + <p>?
+
+    - Semántica: <figure> indica que la imagen y su pie forman una unidad de contenido.
+      <figcaption> dice explícitamente "este texto es el pie de ESTA imagen". Con <img> + <p>
+      el navegador no sabe que el párrafo está relacionado con la imagen.
+    - Accesibilidad: los lectores de pantalla asocian el figcaption a la imagen y lo leen
+      junto a ella.
+    - SEO: los buscadores entienden mejor de qué trata la imagen.
+    - Organización y estilos: el bloque se puede mover o maquetar con CSS como una sola pieza.
+    - Ojo: figcaption no sustituye al alt. El alt describe la imagen para quien no la ve;
+      el figcaption es un pie de foto visible para todos.
+    -->
+</body>
+</html>
